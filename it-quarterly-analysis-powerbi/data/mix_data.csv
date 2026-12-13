@@ -1,0 +1,51 @@
+company_id,fy_quarter,dimension,segment_reported,segment_std,share_pct
+WIPRO,Q2FY27,vertical,"Banking, Financial Services and Insurance",BFSI,34.5
+WIPRO,Q2FY27,vertical,Consumer,Retail & Consumer,19.2
+WIPRO,Q2FY27,vertical,Technology and Communications,"Tech, Media & Comms",16.5
+WIPRO,Q2FY27,vertical,"Energy, Manufacturing and Resources",Manufacturing & Energy,16.3
+WIPRO,Q2FY27,vertical,Health,Healthcare & Life Sciences,13.5
+WIPRO,Q2FY27,geography,Americas 1,Americas,34.4
+WIPRO,Q2FY27,geography,Americas 2,Americas,25.6
+WIPRO,Q2FY27,geography,Europe,Europe,27.4
+WIPRO,Q2FY27,geography,APMEA,Rest of World,12.6
+TECHM,Q2FY27,vertical,Communications,"Tech, Media & Comms",33.5
+TECHM,Q2FY27,vertical,Manufacturing,Manufacturing & Energy,18.2
+TECHM,Q2FY27,vertical,Hi-Tech and Media,"Tech, Media & Comms",13.0
+TECHM,Q2FY27,vertical,"Banking, Financial services & Insurance",BFSI,16.4
+TECHM,Q2FY27,vertical,"Retail, Transport & Logistics",Retail & Consumer,8.73
+TECHM,Q2FY27,vertical,Healthcare & Life Sciences,Healthcare & Life Sciences,7.32
+TECHM,Q2FY27,vertical,Others,Other,2.8
+TECHM,Q2FY27,geography,Americas,Americas,48.55
+TECHM,Q2FY27,geography,Europe,Europe,27.65
+TECHM,Q2FY27,geography,Rest of world,Rest of World,23.81
+INFY,Q2FY27,vertical,Financial Services,BFSI,28.0
+INFY,Q2FY27,vertical,Manufacturing,Manufacturing & Energy,16.0
+INFY,Q2FY27,vertical,"Energy, Utilities, Resources & Services",Manufacturing & Energy,14.2
+INFY,Q2FY27,vertical,Retail,Retail & Consumer,11.5
+INFY,Q2FY27,vertical,Communication,"Tech, Media & Comms",12.5
+INFY,Q2FY27,vertical,Hi-Tech,"Tech, Media & Comms",6.8
+INFY,Q2FY27,vertical,Life Sciences,Healthcare & Life Sciences,8.4
+INFY,Q2FY27,vertical,Others,Other,2.6
+INFY,Q2FY27,geography,North America,Americas,54.6
+INFY,Q2FY27,geography,Europe,Europe,32.5
+INFY,Q2FY27,geography,Rest of the world,Rest of World,10.1
+INFY,Q2FY27,geography,India,Rest of World,2.8
+TCS,Q2FY27,vertical,BFSI,BFSI,32.8
+TCS,Q2FY27,vertical,Consumer Business,Retail & Consumer,14.9
+TCS,Q2FY27,vertical,Life Sciences & Healthcare,Healthcare & Life Sciences,10.3
+TCS,Q2FY27,vertical,Manufacturing,Manufacturing & Energy,9.0
+TCS,Q2FY27,vertical,Technology & Services,"Tech, Media & Comms",8.6
+TCS,Q2FY27,vertical,Communication & Media,"Tech, Media & Comms",5.8
+TCS,Q2FY27,vertical,"Energy, Resources and Utilities",Manufacturing & Energy,6.2
+TCS,Q2FY27,vertical,Regional Markets & Others,Other,12.4
+TCS,Q2FY27,geography,North America,Americas,48.3
+TCS,Q2FY27,geography,Latin America,Americas,2.1
+TCS,Q2FY27,geography,UK,Europe,17.8
+TCS,Q2FY27,geography,Continental Europe,Europe,15.2
+TCS,Q2FY27,geography,Asia Pacific,Rest of World,8.6
+TCS,Q2FY27,geography,India,Rest of World,5.5
+TCS,Q2FY27,geography,MEA,Rest of World,2.5
+HCLT,Q2FY27,geography,Americas (US),Americas,56.1
+HCLT,Q2FY27,geography,Europe,Europe,26.9
+HCLT,Q2FY27,geography,Rest of World,Rest of World,13.6
+HCLT,Q2FY27,geography,India,Rest of World,3.4

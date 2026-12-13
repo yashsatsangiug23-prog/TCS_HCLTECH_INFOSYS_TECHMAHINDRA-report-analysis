@@ -1,0 +1,25 @@
+company_id,company_name,fy_quarter,seq,revenue_usd_mn,op_margin_pct,headcount,attrition_ltm_pct,utilization_pct,offshore_pct,source,notes
+WIPRO,Wipro,Q1FY26,7,2587.4,17.3,233232,15.1,85.0,59.8,Wipro Q2FY27 Analyst Datasheet p2-3,IT Services segment revenue & operating margin; utilisation = net excl. trainees (IT Services excl. BPS); attrition = voluntary TTM (IT Services excl. BPS); offshore = revenue % of services
+WIPRO,Wipro,Q2FY26,8,2604.3,16.7,235492,14.9,86.4,60.2,Wipro Q2FY27 Analyst Datasheet p2-3,as above
+WIPRO,Wipro,Q3FY26,9,2635.4,17.6,242021,14.2,83.1,61.6,Wipro Q2FY27 Analyst Datasheet p2-3,as above
+WIPRO,Wipro,Q4FY26,10,2651.0,17.3,242156,13.8,83.5,62.8,Wipro Q2FY27 Analyst Datasheet p2-3,as above
+WIPRO,Wipro,Q1FY27,11,2614.5,16.0,243044,13.9,83.6,62.4,Wipro Q2FY27 Analyst Datasheet p2-3,as above
+WIPRO,Wipro,Q2FY27,12,2611.5,16.5,236328,13.8,83.4,62.2,Wipro Q2FY27 Analyst Datasheet p1-3,as above
+TECHM,Tech Mahindra,Q1FY26,7,1564.4,11.06,148517,12.6,84.97,78.61,TechM Q2FY27 Datasheet (xlsx): P&L US$ mn + Operating Metrics,USD revenue is a convenience translation; EBIT margin; attrition = IT LTM; utilisation = IT (organic); offshore = IT HEADCOUNT split (not revenue)
+TECHM,Tech Mahindra,Q2FY26,8,1585.9,12.14,152714,12.8,84.43,78.27,TechM Q2FY27 Datasheet (xlsx),as above
+TECHM,Tech Mahindra,Q3FY26,9,1609.9,13.10,149616,12.3,86.55,77.86,TechM Q2FY27 Datasheet (xlsx),as above
+TECHM,Tech Mahindra,Q4FY26,10,1624.7,13.80,147623,12.1,86.12,77.76,TechM Q2FY27 Datasheet (xlsx),as above
+TECHM,Tech Mahindra,Q1FY27,11,1660.4,14.40,146760,11.8,87.04,77.50,TechM Q2FY27 Datasheet (xlsx),as above
+TECHM,Tech Mahindra,Q2FY27,12,1693.4,14.80,152206,11.7,88.85,76.40,TechM Q2FY27 Datasheet (xlsx),as above
+INFY,Infosys,Q2FY26,8,5076,21.0,331991,14.3,85.1,76.8,Infosys Q2FY27 Fact Sheet p2-3,Operating margin (IFRS); utilisation = excl. trainees (consolidated IT services); attrition = voluntary LTM IT services; offshore = EFFORT %
+INFY,Infosys,Q1FY27,11,5082,21.1,328062,13.0,84.9,77.2,Infosys Q2FY27 Fact Sheet p2-3,as above
+INFY,Infosys,Q2FY27,12,5145,21.0,332542,12.7,85.4,77.4,Infosys Q2FY27 Fact Sheet p1-3,as above
+TCS,TCS,Q1FY26,7,,,613069,,,,TCS Q2FY27 Financial Results deck p12,Headcount only (revenue for this quarter not in the deck)
+TCS,TCS,Q2FY26,8,7466,25.2,593314,,,,TCS Q2FY27 Financial Results deck p6 p12 p18,Operating margin excl. exceptional items; utilisation and offshore mix NOT DISCLOSED in deck
+TCS,TCS,Q3FY26,9,7509,25.2,582163,,,,TCS Q2FY27 Financial Results deck p6 p12,Operating margin excl. exceptional items
+TCS,TCS,Q4FY26,10,7621,25.3,584519,,,,TCS Q2FY27 Financial Results deck p6 p12,
+TCS,TCS,Q1FY27,11,7624,24.0,593798,,,,TCS Q2FY27 Financial Results deck p6 p12 p18,Operating margin excl. exceptional items
+TCS,TCS,Q2FY27,12,7642,24.0,598056,13.3,,,TCS Q2FY27 Financial Results deck p4 p6 p12 p18,Attrition = voluntary LTM IT services (excl. subsidiaries); utilisation and offshore mix NOT DISCLOSED
+HCLT,HCLTech,Q2FY26,8,3644,17.4,226640,12.6,,,HCLTech Q2FY27 Ind AS filing p3 (EBIT) + Q2FY26 press release (USD rev; headcount) + news (attrition),EBIT margin = segment results / revenue from Ind AS filing; attrition = LTM excl. involuntary and DPO; utilisation and offshore not disclosed
+HCLT,HCLTech,Q1FY27,11,,16.9,223889,12.7,,,HCLTech Q2FY27 Ind AS filing p3 + news,USD revenue not available for this quarter; headcount = Q2FY27 headcount minus 6450 net adds
+HCLT,HCLTech,Q2FY27,12,3724,18.2,230339,12.8,,,HCLTech Q2FY27 Ind AS filing p3 (EBIT) + Q2FY27 investor release via news (USD rev; headcount; attrition),EBIT incl. 84 bps restructuring cost (19.0% excl.)
